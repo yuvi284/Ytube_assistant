@@ -1,0 +1,114 @@
+body {
+  width: 320px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 15px;
+  background-color: #121212;
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h2 {
+  margin: 0;
+  text-align: center;
+  color: #ff0000;
+}
+
+.status-msg {
+  font-size: 13px;
+  color: #aaa;
+  text-align: center;
+}
+
+button {
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+#chatBox {
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #333;
+  padding: 10px;
+  background: #1e1e1e;
+  border-radius: 5px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.msg {
+  margin-bottom: 8px;
+}
+
+.user {
+  color: #4facfe;
+  font-weight: bold;
+}
+
+.ai {
+  color: #00f2fe;
+  font-weight: bold;
+}
+
+.input-row {
+  display: flex;
+  gap: 5px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #333;
+  background: #2a2a2a;
+  color: white;
+}
+
+/* Markdown Styling */
+.msg h1,
+.msg h2,
+.msg h3 {
+  margin: 10px 0 5px 0;
+  color: #ff0000;
+  font-size: 1.1em;
+}
+
+.msg pre {
+  background: #000;
+  padding: 8px;
+  border-radius: 5px;
+  overflow-x: auto;
+  margin: 5px 0;
+  border: 1px solid #444;
+}
+
+.msg code {
+  font-family: 'Consolas', monospace;
+  background: #333;
+  padding: 2px 4px;
+  border-radius: 3px;
+  color: #f8f8f2;
+}
+
+.msg ul {
+  padding-left: 20px;
+  margin: 5px 0;
+}
+
+.msg strong {
+  color: #fff;
+}

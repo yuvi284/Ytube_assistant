@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YT Video Chatbot",
+  "version": "1.0",
+  "description": "Chat with any YouTube video using RAG and Pinecone.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
